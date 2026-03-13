@@ -1,0 +1,92 @@
+:root {
+  --sky-primary: #2668ff;
+  --sky-secondary: #38bdf8;
+  --sky-dark: #11213d;
+  --sky-bg: #f3f7ff;
+  --card-bg: rgba(255, 255, 255, 0.92);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(135deg, #eaf2ff 0%, #f5fbff 50%, #edf9ff 100%);
+  color: #1d2b46;
+}
+
+.app-shell {
+  min-height: 100vh;
+}
+
+.glass-card {
+  background: var(--card-bg);
+  backdrop-filter: blur(8px);
+  border: 1px solid rgba(38, 104, 255, 0.12);
+  border-radius: 16px;
+  box-shadow: 0 10px 30px rgba(17, 33, 61, 0.12);
+}
+
+.page-title {
+  font-weight: 700;
+  color: var(--sky-dark);
+}
+
+.auth-page {
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  padding: 2rem 1rem;
+}
+
+.auth-card {
+  width: 100%;
+  max-width: 460px;
+  padding: 1.5rem;
+}
+
+.navbar-gradient {
+  background: linear-gradient(90deg, var(--sky-primary) 0%, #4f46e5 100%);
+  box-shadow: 0 8px 24px rgba(79, 70, 229, 0.35);
+}
+
+.hero-banner {
+  background: linear-gradient(120deg, #1d4ed8, #0ea5e9);
+  color: #fff;
+  border-radius: 18px;
+  padding: 1.2rem 1.4rem;
+  margin-bottom: 1rem;
+}
+
+.weather-temp {
+  font-size: 2.2rem;
+  font-weight: 700;
+}
+
+.dashboard-grid {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 1rem;
+}
+
+@media (max-width: 992px) {
+  .dashboard-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.history-list .list-group-item {
+  border: none;
+  border-bottom: 1px solid rgba(17, 33, 61, 0.08);
+}
+
+.pill-btn {
+  border-radius: 999px;
+}
+
+.form-control,
+.btn {
+  border-radius: 10px;
+}
